@@ -5,8 +5,13 @@
     );
 }
 
+/* The app layout's sidebar: its last child is the fixed container. A sidebar nested in a
+   page (a chat's list panel) sits in a second wrapper, and its last child is its footer. */
 header,
-[data-slot='sidebar']:not([data-mobile='true']) > div:last-child {
+[data-slot='sidebar']:not([data-mobile='true']):not(
+        [data-slot='sidebar-wrapper'] [data-slot='sidebar-wrapper'] *
+    )
+    > div:last-child {
     transition: top 200ms ease-linear;
 }
 
@@ -23,12 +28,18 @@ html:has([data-announcement-banner]) {
         height: calc(100vh - var(--announcement-banner-height));
     }
 
-    & [data-slot='sidebar']:not([data-mobile='true']) > div:last-child {
+    &
+        [data-slot='sidebar']:not([data-mobile='true']):not(
+            [data-slot='sidebar-wrapper'] [data-slot='sidebar-wrapper'] *
+        )
+        > div:last-child {
         top: var(--announcement-banner-height);
         height: calc(100svh - var(--announcement-banner-height));
     }
 
-    & [data-slot='sidebar-wrapper'] {
+    /* The app layout's wrapper only: a sidebar nested in a page (a chat's list panel) is sized
+       by that page, and a window-high minimum stretched it past the page. */
+    & [data-slot='sidebar-wrapper']:not([data-slot='sidebar-wrapper'] *) {
         min-height: calc(100svh - var(--announcement-banner-height));
     }
 }
