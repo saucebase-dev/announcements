@@ -22,7 +22,7 @@
   "homepage": "https://saucebase-dev.github.io/docs/modules/announcements/",
   "type": "saucebase-module",
   "license": "MIT",
-  "version": "v3.6.1",
+  "version": "v3.6.2",
   "require": {
     "saucebase/core": "^3.1"
   },
