@@ -19,7 +19,7 @@
     "notice-bar",
     "scheduling"
   ],
-  "homepage": "https://saucebase-dev.github.io/docs/modules/announcements/",
+  "homepage": "https://docs.saucebase.dev/modules/announcements/",
   "type": "saucebase-module",
   "license": "MIT",
   "version": "v3.6.2",
