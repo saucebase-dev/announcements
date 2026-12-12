@@ -9,6 +9,9 @@
 
 </div>
 
+> [!TIP]
+> **Full documentation:** [docs.saucebase.dev/modules/announcements](https://docs.saucebase.dev/modules/announcements/)
+
 Laravel site-wide announcement banners for Saucebase, scheduled and targeted, on Vue or React.
 
 A module for [Saucebase](https://github.com/saucebase-dev/saucebase), the AI-ready Laravel SaaS kit. Modules are Composer packages you add to a Saucebase app; once installed, the code is yours to change.
@@ -17,9 +20,9 @@ A module for [Saucebase](https://github.com/saucebase-dev/saucebase), the AI-rea
 
 - **A banner on every page**, sticky at the top, with no layout changes
 - **Scheduling**: a start and end date, or open-ended
-- **Audience**: visitors, signed-in users, or both
+- **Audience**: guests, signed-in users, or both
 - **Dismissable**: closed banners stay closed for a year
-- **Rich text**: links and bold text in the message
+- **Rich text**: bold, italic, underline, strike, links and lists in the message
 - **Admin panel** to write and manage announcements
 - **Vue and React**
 
